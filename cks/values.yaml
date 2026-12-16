@@ -133,6 +133,8 @@ appConfig:
   publicKeyPath: /run/secrets/rsa001.pub
   privateKeyPath: /run/secrets/rsa001.pem
   keyProviderType: file
+  # -- Enable post-quantum organization keys.
+  pqOrgKeysEnabled: false
   hmacAuthEnabled: true
   jwtAuthEnabled: true
   jwtAuthIssuer: https://api.virtru.com
