@@ -3,6 +3,16 @@ entries:
   cks:
   - apiVersion: v2
     appVersion: v3.0.0
+    created: "2026-12-16T13:04:46.080013-06:00"
+    description: A service for Virtru customers who wish to manage their own keys
+    digest: 311702bd3b14668700b36c2a25473b9cc0933c9e2b6ba2336cff07b777b7b535
+    name: cks
+    type: application
+    urls:
+    - cks-2.0.1.tgz
+    version: 2.0.1
+  - apiVersion: v2
+    appVersion: v3.0.0
     created: "2026-11-19T10:32:38.354126-06:00"
     description: A service for Virtru customers who wish to manage their own keys
     digest: b0953012bb54291cb57032dca4d8252ecf084a4e60089dcb3dde69c12a8a33f7
@@ -2091,4 +2101,4 @@ entries:
     urls:
     - sharepoint-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-19T11:52:23.304012-05:00"
+generated: "2026-12-16T13:04:46.079293-06:00"

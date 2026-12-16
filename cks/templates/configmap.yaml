@@ -24,6 +24,7 @@ data:
   # Key Provider
   KEY_PROVIDER_PATH: {{ default "/app/keys" .Values.appSecrets.virtruKeys.mountPath }}
   KEY_PROVIDER_TYPE: {{ default "file" .Values.appConfig.keyProviderType }}
+  PQ_ORG_KEYS_ENABLED: {{ .Values.appConfig.pqOrgKeysEnabled | toString | quote }}
 
   # Authentication
   HMAC_AUTH_ENABLED: "{{ default true .Values.appConfig.hmacAuthEnabled }}"
