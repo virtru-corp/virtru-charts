@@ -17,7 +17,8 @@ do
   helm lint $i
   if [ "$i" != "common-lib" ]; then
     helm template $i -f $i/values.yaml
-    npx @bitnami/readme-generator-for-helm -v $i/values.yaml -r $i/README.md
+    npm_config_registry=https://nexus.mgmt.virtru.com/repository/npm-virtru/ \
+      npx @bitnami/readme-generator-for-helm -v $i/values.yaml -r $i/README.md
   fi
   helm package $i
 done
